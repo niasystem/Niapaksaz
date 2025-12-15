@@ -1,0 +1,87 @@
+
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نیا پاک ساز | اجرای کلین روم</title>
+  <style>
+    body {font-family: Tahoma, Arial, sans-serif; margin:0; background:#f5f7fa; color:#333;}
+    header {background:#0f766e; color:#fff; padding:30px 20px;}
+    header h1 {margin:0; font-size:32px;}
+    header p {margin-top:10px; font-size:18px;}
+    nav {background:#115e59; padding:10px 20px;}
+    nav a {color:#fff; margin-left:15px; text-decoration:none; font-size:15px;}
+    section {padding:50px 20px; max-width:1200px; margin:auto;}
+    h2 {color:#0f766e; margin-bottom:20px;}
+    .services, .gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .card {background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 12px rgba(0,0,0,0.08);}
+    .card img {width:100%; border-radius:10px; margin-bottom:15px;}
+    .about {line-height:2;}
+    .contact {background:#0f766e; color:#fff; border-radius:16px; padding:30px;}
+    footer {background:#022c22; color:#fff; text-align:center; padding:20px; font-size:14px;}
+  </style>
+</head>
+<body><header>
+  <h1>نیا پاک ساز</h1>
+  <p>طراحی و اجرای تخصصی کلین روم و فضاهای صنعتی پاک</p>
+</header><nav>
+  <a href="#about">درباره ما</a>
+  <a href="#services">خدمات</a>
+  <a href="#gallery">نمونه پروژه‌ها</a>
+  <a href="#contact">تماس با ما</a>
+</nav><section id="about">
+  <h2>درباره نیا پاک ساز</h2>
+  <div class="about card">
+    <p>
+      شرکت <strong>نیا پاک ساز</strong> با تکیه بر تجربه اجرایی و دانش فنی، در زمینه طراحی و اجرای انواع کلین روم (Clean Room) فعالیت می‌کند. 
+      هدف ما ایجاد فضاهای استاندارد، ایمن و مطابق با الزامات صنایع دارویی، غذایی، الکترونیک و آزمایشگاهی است.
+    </p>
+    <p>
+      این متن نمونه است و شما می‌توانید بعداً توضیحات، سوابق کاری، مجوزها و افتخارات شرکت را ویرایش و تکمیل نمایید.
+    </p>
+  </div>
+</section><section id="services">
+  <h2>خدمات ما</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Sandwich+Panel" alt="ساندویچ پنل کلین روم">
+      <h3>اجرای کلین روم با ساندویچ پنل</h3>
+      <p>طراحی و اجرای کلین روم با استفاده از ساندویچ پنل‌های استاندارد، قابل شستشو و آنتی باکتریال.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=HVAC+Air+Handling" alt="هواساز کلین روم">
+      <h3>هواساز و سیستم HVAC</h3>
+      <p>نصب و راه‌اندازی هواسازهای صنعتی، فیلتر هپا، کنترل دما، رطوبت و فشار مثبت یا منفی.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Ducting" alt="کانال کشی">
+      <h3>کانال‌کشی و تهویه</h3>
+      <p>طراحی و اجرای کانال‌کشی اصولی با رعایت استانداردهای بهداشتی و صنعتی.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250?text=Electrical+Works" alt="اجرای برق سالن">
+      <h3>اجرای برق سالن‌ها</h3>
+      <p>اجرای کامل سیستم برق، روشنایی، تابلو برق و ارتینگ سالن‌های صنعتی و کلین روم.</p>
+    </div>
+  </div>
+</section><section id="gallery">
+  <h2>نمونه پروژه‌ها</h2>
+  <div class="gallery">
+    <div class="card"><img src="https://via.placeholder.com/400x250?text=Clean+Room+1" alt="پروژه 1"></div>
+    <div class="card"><img src="https://via.placeholder.com/400x250?text=Clean+Room+2" alt="پروژه 2"></div>
+    <div class="card"><img src="https://via.placeholder.com/400x250?text=Clean+Room+3" alt="پروژه 3"></div>
+  </div>
+  <p style="margin-top:20px;">تصاویر فوق نمونه هستند و می‌توانید عکس پروژه‌های واقعی خود را جایگزین کنید.</p>
+</section><section id="contact">
+  <h2>تماس با ما</h2>
+  <div class="contact">
+    <p><strong>نام شرکت:</strong>نیا پاک ساز</p>
+    <p><strong>شماره تماس:</strong> 09xxxxxxxxx</p>
+    <p><strong>ایمیل:</strong> info@niapaksazan.com</p>
+    <p><strong>آدرس:</strong> (قابل ویرایش توسط شما)</p>
+    <p>برای دریافت مشاوره و بازدید پروژه، با ما تماس بگیرید.</p>
+  </div>
+</section><footer>
+  <p>© کلیه حقوق این وب‌سایت متعلق به شرکت نیا پاک ساز می‌باشد.</p>
+</footer></body>
+</html>
